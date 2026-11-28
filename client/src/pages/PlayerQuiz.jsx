@@ -3,8 +3,8 @@ import { io } from "socket.io-client";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
-const API_URL = "http://localhost:5000/api";
-const SOCKET_URL = "http://localhost:5000";
+const API_URL = "https://wevdev-capstone.onrender.com/api";
+const SOCKET_URL = "https://wevdev-capstone.onrender.com";
 
 function PlayerQuiz() {
   const navigate = useNavigate();

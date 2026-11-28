@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "./PlayerJoin.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://wevdev-capstone.onrender.com/api";
 
 function PlayerJoin() {
   const { token } = useAuth();

@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { io } from "socket.io-client";
 import { useAuth } from "../context/AuthContext";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://wevdev-capstone.onrender.com/api";
 
 function Leaderboard() {
   const { token } = useAuth();
@@ -20,7 +20,7 @@ function Leaderboard() {
       return;
     }
 
-    const socket = io("http://localhost:5000", {
+    const socket = io("https://wevdev-capstone.onrender.com", {
       auth: { token },
     });
 
