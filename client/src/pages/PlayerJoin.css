@@ -1,0 +1,131 @@
+.player-join-page {
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+.player-navbar {
+  background: #202447;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.player-brand {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.player-back {
+  font-size: 14px;
+}
+
+.player-join-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.player-join-card {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.join-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.player-join-card h1 {
+  margin-bottom: 12px;
+}
+
+.player-join-card > p {
+  color: #777b8e;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.player-join-card form {
+  text-align: left;
+}
+
+.player-join-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.player-join-card input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  font-size: 22px;
+  letter-spacing: 6px;
+  text-align: center;
+  outline: none;
+}
+
+.player-join-card input:focus {
+  border-color: #6554d9;
+}
+
+.player-join-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #6554d9;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.player-join-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.join-help {
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.player-error,
+.player-success {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.player-error {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.player-success {
+  background: #eaf8ef;
+  color: #237a43;
+}
+
+@media (max-width: 500px) {
+  .player-join-card {
+    padding: 30px 20px;
+  }
+}
